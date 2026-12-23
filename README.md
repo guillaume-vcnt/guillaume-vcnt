@@ -1,6 +1,6 @@
 # Hi there 👋
 
-After initial experience in graphic design and retail, followed by time abroad in the United States and Canada, I chose to reconnect with computer science and broaden my skill set upon returning to France. After completing several intensive training programs, I’m now working as a Cloud Specialist Business Apps.
+My goal is to support businesses in resolving their technical challenges and delivering digital transformation projects, with a particular interest in automation and artificial intelligence solutions.
 
 10 things about me :
 - 🐺 I have a young Husky named Lúthien
@@ -13,8 +13,31 @@ After initial experience in graphic design and retail, followed by time abroad i
 - 🌲 I have a deep passion for hiking
 - 🖤 My favorite color is black
 - 🍕 I love eating pizza
-# 
-<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/0/0a/Unofficial_Windows_logo_variant_-_2002%E2%80%932012_%28Multicolored%29.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" /> <img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg" /> <img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/b/b5/ChatGPT_logo_Square.svg" /> <img height="40" width="40" src="https://static.vecteezy.com/system/resources/thumbnails/032/329/175/small_2x/canva-icon-logo-symbol-free-png.png" />
-<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" /> <img height="60" width="60" src="https://upload.wikimedia.org/wikipedia/commons/d/db/Npm-logo.svg" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /> <img height="40" width="40" src="https://neon.tech/brand/neon-logomark-light-color.svg" /> <img height="60" width="60" src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Docker_%28container_engine%29_logo_%28cropped%29.png" /> <img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" />
-# 
-<img height="100" width="100" src="https://images.credly.com/images/e807f203-a235-4c69-b9ee-f31bf015af6f/image.png" /> <img height="100" width="100" src="https://images.credly.com/images/5624b38a-5471-4d5c-a2bd-f4575babaa61/image.png"> <img height="100" width="100" src="https://images.credly.com/images/9076eea9-e875-4963-9dcd-0f5c33b3b380/blob" /> <img height="100" width="100" src="https://images.credly.com/images/50b96632-6cbb-40b7-ac0e-b83f49ff7f94/image.png" /> <img height="100" width="100" src="https://images.credly.com/images/82b908e1-fdcd-4785-9d32-97f11ccbcf08/image.png" />
+
+#
+<p align="left">
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original&uselang=fr" /> 
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Microsoft_365_%282022%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" /> 
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Microsoft-copilot-2026-seeklogo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" /> 
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" /> 
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Microsoft_Power_Platform_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" /> 
+<img height="40" width="40" src="https://adoption.microsoft.com/wp-content/uploads/webp/2022/05/icon-dynamics-365.png.webp" />
+<img height="40" width="40" src="https://static.powerapps.com/resource/ppcr/releases/v1.0.1811/1.0.1811.4743/commondataserviceforapps/icon.png" /> 
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" />
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Powerapps-logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" /> 
+<img height="40" width="40" src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Microsoft_Power_Automate.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" />  
+<img height="40" width="40" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStB3GBZ2tU66xauDDjF4AXhY6HdFu00yAjC2y6x-QOWH947gV7qLgAmdpo&s=10" /> 
+<img height="40" width="40" src="https://static.powerapps.com/resource/ppcr/releases/v1.0.1816/1.0.1816.4856/microsoftcopilotstudio/icon.png" /> 
+</p>
+
+#
+<p align="left">
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" /> 
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" /> 
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" /> 
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain-wordmark.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" /> 
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" /> 
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
+<img height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
+</p>
